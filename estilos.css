@@ -172,3 +172,25 @@ footer a:hover{
         font-size: 24px;
     }
 }
+
+
+
+.form-grid{
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* 2 columnas iguales */
+    gap: 15px 20px; /* espacio entre filas y columnas*/
+}
+
+.form-grid .full-width{
+    grid-column: span 2;
+}
+
+.registro-card{
+    background: var(--white);
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    width: 100%;
+    max-width: 400px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}

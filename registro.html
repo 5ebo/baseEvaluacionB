@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+    <main class="registro-container">
+        <section id="Registro" class="registro-card">
+            <header>
+                <h1>MiCRM</h1>
+                <p>Registro</p>
+            </header>
+            <form action="#" method="post" class="form-grid">
+                <fieldset class="grid-fieldset">
+                    <legend>Datos Personales</legend>
+                    <div class="form-group">
+                        <label for="nombre">Nombre:</label>
+                        <input type="text" id="nombre" name="nombre" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Correo electronico:</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="cedula">Cedula</label>
+                        <input type="tel" name="cedula" id="cedula"
+                        pattern="[0-9]{8,10}" required placeholder="Ej. 12345678">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="telefono">Numero telefonico:</label>
+                        <input type="tel" id="telefono" name="telefono" required
+                        pattern="[0-9]{11}">
+                    </div>
+
+                    <div class="form-group checkbox">
+                        <input type="checkbox" id="natural" name="natural" required>
+                        <label for="natural">Natural</label>
+                        <input type="checkbox" id="juridico" name="juridico" required>
+                        <label for="juridico">Juridico</label>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="sector">Seleccione su sector</label>
+                    </div>
+
+                    <div class="form-group select">
+                        <select name="sector" id="sector" required>
+                            <option value="industria">Industrial</option>
+                            <option value="tecnologiainf">Tecnologia e informacion</option>
+                            <option value="comercio">Comercio</option>
+                            <option value="agropecuario">Agropecuario</option>
+                        </select>
+                    </div>
+                </fieldset>
+            </form>
+        </section>
+    </main>
+</body>
+</html>
